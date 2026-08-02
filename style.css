@@ -1,0 +1,19 @@
+:root { --sage:#7a8270; --paper:#eef0e9; --brown:#684122; }
+* { box-sizing:border-box; }
+body { margin:0; min-width:320px; background:radial-gradient(circle at 50% 0,#abb3a4,#707865); font-family:Arial,sans-serif; }
+button,a { -webkit-tap-highlight-color:transparent; }
+.site-shell { min-height:100svh; display:grid; place-items:center; padding:20px; }
+.screen { position:relative; width:min(100%, 620px); line-height:0; box-shadow:0 20px 55px rgba(20,27,17,.3); overflow:hidden; transform-origin:center; }
+.screen img { display:block; width:100%; height:auto; user-select:none; }
+.card-button { display:block; width:100%; padding:0; border:0; background:transparent; cursor:pointer; line-height:0; transition:transform .6s cubic-bezier(.18,.86,.21,1), filter .45s ease; }
+.card-button:hover,.card-button:focus-visible { transform:translateY(-7px) rotateX(2deg); filter:drop-shadow(0 16px 15px rgba(0,0,0,.2)); outline:3px solid #d1a73e; outline-offset:4px; }
+.cover-screen.is-leaving { animation:seal-open .7s cubic-bezier(.2,.75,.2,1) both; }
+.invitation-screen.is-entering,.reception-screen.is-entering { animation:page-in .72s cubic-bezier(.2,.75,.2,1) both; }
+.next-button,.location-button,.back-button { position:absolute; display:block; border:0; background:transparent; cursor:pointer; outline-offset:4px; }
+.next-button { right:8%; top:48%; width:25%; height:12%; }.next-button:focus-visible { outline:3px solid var(--brown); }
+.location-button { left:28%; top:51%; width:48%; height:8%; }.location-button:focus-visible { outline:3px solid var(--brown); }
+.back-button { left:5%; top:52%; width:22%; height:11%; }.back-button:focus-visible { outline:3px solid var(--brown); }
+@keyframes seal-open { 45% { opacity:.45; transform:scale(1.06) rotateX(4deg); } 100% { opacity:0; transform:scale(1.18) rotateX(8deg); } }
+@keyframes page-in { from { opacity:0; transform:scale(.9) translateY(25px); } to { opacity:1; transform:scale(1) translateY(0); } }
+@media (max-width:500px) { .site-shell { padding:0; }.screen { width:100%; min-height:100svh; box-shadow:none; }.screen img { min-height:100svh; object-fit:cover; object-position:center; } }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation-duration:.01ms!important; transition-duration:.01ms!important; } }

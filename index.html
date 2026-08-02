@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#213529">
+  <meta name="description" content="The wedding celebration of Sonal and Ajay.">
+  <title>Sonal & Ajay | Wedding Celebration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="site-shell">
+    <section class="screen cover-screen" id="cover">
+      <button class="card-button" id="open-invitation" type="button" aria-label="Open Sonal and Ajay's wedding invitation">
+        <img src="assets/cover.png" alt="A sealed sage-green envelope reading You are invited. Tap to open.">
+      </button>
+    </section>
+
+    <section class="screen invitation-screen" id="invitation" aria-label="Wedding invitation" hidden>
+      <img src="assets/invitation.png" alt="Sonal and Ajay invite you to celebrate their wedding. An evening to celebrate the magic of 11:11, from 6 PM onwards.">
+      <button class="next-button" id="open-reception" type="button" aria-label="Open reception details"></button>
+    </section>
+
+    <section class="screen reception-screen" id="reception" aria-label="Reception details" hidden>
+      <img src="assets/reception.png" alt="Reception on Wednesday, November 11, 2026, from 6 to 9 PM at Sai's Lotus Villa in Coimbatore. Wedding ceremony at 11:11 AM at Muthumariamman Temple.">
+      <a class="location-button" href="https://www.google.com/maps/place/Sai's+lotus+villa+-+Homestay+%26+Event+venue/@11.0550407,76.916145,939m/data=!3m2!1e3!4b1!4m9!3m8!1s0x3ba85f71acaab2e5:0x8845d6f277a19636!5m2!4m1!1i2!8m2!3d11.0550407!4d76.916145!16s%2Fg%2F11whg6wcrk!5m1!1e1?entry=ttu&g_ep=EgoyMDI2MDcyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="View Sai's Lotus Villa location in Google Maps"></a>
+      <button class="back-button" id="back-to-invitation" type="button" aria-label="Back to invitation"></button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
